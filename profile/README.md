@@ -8,9 +8,15 @@
 
 <p align="center">
   <a href="https://www.noether.one">Website</a> &nbsp;·&nbsp;
+  <a href="https://www.noether.one/docs">Docs</a> &nbsp;·&nbsp;
   <a href="https://www.noether.one/research">Research</a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/n01labs">Datasets</a> &nbsp;·&nbsp;
   <a href="mailto:founders@noether.one">Contact</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/noetherlabs/probebench/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/noetherlabs/probebench/validate.yml?branch=main&amp;label=ProbeBench" alt="ProbeBench checks"></a>
+  <a href="https://github.com/noetherlabs/noether-twin/actions/workflows/registration.yml"><img src="https://img.shields.io/github/actions/workflow/status/noetherlabs/noether-twin/registration.yml?branch=main&amp;label=Noether%20Twin" alt="Noether Twin checks"></a>
 </p>
 
 **How much more data could a telescope receive from orbit if we changed only its software?**
