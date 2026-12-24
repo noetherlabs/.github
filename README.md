@@ -21,3 +21,5 @@ This repository holds our [organization profile](profile/README.md), shared [con
 - [Noether Twin](https://github.com/noetherlabs/noether-twin) compares optical calibration with increasing the resolution of a model.
 
 For questions about an experiment, open an issue in its project repository.
+
+<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Designed in Bengaluru, India.</sub></p>

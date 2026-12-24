@@ -40,3 +40,5 @@ In a [288-episode simulation](https://github.com/noetherlabs/probebench/blob/mai
 [Read the study](https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md) · [Reproduce the figures](https://github.com/noetherlabs/noether-twin#install-and-check) · [Get the data](https://huggingface.co/datasets/n01labs/twin-registration-development-v1)
 
 Both studies use simulations. The open question for a ground station is how much additional data reaches the modem during a pass with the same telescope.
+
+<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Designed in Bengaluru, India.</sub></p>
