@@ -48,4 +48,4 @@ Both studies use simulations. The field test we care about is how much useful da
   <a href="mailto:founders@noether.one">Contact</a>
 </p>
 
-<p align="center"><sub>Noether Labs · Bengaluru, India</sub></p>
+<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Designed in Bengaluru, India.</sub></p>
