@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<p align="center"><strong>Adaptive control and calibration for satellite laser links.</strong></p>
+<p align="center"><strong>Noether Labs builds adaptive optics software for satellite laser links.</strong></p>
 
 <p align="center">
   <a href="https://www.noether.one">Website</a> &nbsp;·&nbsp;
