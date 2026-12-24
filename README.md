@@ -29,4 +29,4 @@ File scientific issues in the project that produced the result. Use [this tracke
   <a href="mailto:founders@noether.one">Contact</a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Designed in Bengaluru, India.</sub></p>
+<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Built in Bengaluru, India.</sub></p>
