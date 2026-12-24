@@ -1,22 +1,21 @@
-# Contributing
+# Contributing to Noether Labs
 
-Thank you for your interest in Noether Labs.
+Start with a result you can check. Both examples run locally with Python 3.11 and the standard library after cloning.
 
-This repository holds shared GitHub organization configuration. For scientific software contributions, open issues and pull requests in the relevant [project repository](https://github.com/noetherlabs). A project's own contribution and security policies take precedence over these defaults.
+| Project | First command in the project directory | What to look for |
+| --- | --- | --- |
+| [ProbeBench](https://github.com/noetherlabs/probebench#contribute) | `python3 scripts/compare_probes.py` | How much worse did the image get while the controller took a measurement? |
+| [Noether Twin](https://github.com/noetherlabs/noether-twin#contribute) | `python3 scripts/compare_grids.py` | Does calibration still help when you compare it with a finer grid? |
 
-## Before opening an issue
+## Choose a change
 
-- Check existing issues and documented limitations.
-- Include a minimal reproduction, commands, configuration, expected and observed behavior, environment and relevant logs.
-- For scientific discrepancies, identify the experiment, metric, units, random seeds and source revision.
-- Do not post secrets, personal information or undisclosed security vulnerabilities in public issues.
+A small improvement to an example, a clearer figure or an independent numerical check makes a useful first pull request. For a new algorithm, start with a short proposal in [ProbeBench](https://github.com/noetherlabs/probebench/issues/new/choose) or [Noether Twin](https://github.com/noetherlabs/noether-twin/issues/new/choose). Name the baseline and what would change your mind.
 
-## Pull requests
+## Submit a pull request
 
-1. Explain the problem and the intended behavioral change.
-2. Keep the change scoped; include tests or a reproducible verification procedure.
-3. Preserve raw evidence and provenance when changing experiments or reported results.
-4. Report failures and regressions, not only favorable outcomes.
-5. Link the relevant issue, study protocol or design discussion.
+1. Fork the project and create a branch from its default branch. Follow that project's contribution guide.
+2. Add a focused test or a reproducible before-and-after example. Keep original results and acquisition records intact.
+3. Report the command, revision and outcome. For experiments include units, budgets, failures and cases where the baseline wins.
+4. Link the issue or study. Credit the authors of any code or data you reuse and check the project license.
 
-See each project's README, `CONTRIBUTING.md`, and licensing terms before submitting changes.
+Use synthetic or redistributable public data. Follow the [code of conduct](https://github.com/noetherlabs/.github/blob/main/CODE_OF_CONDUCT.md) and [report sensitive issues privately](https://github.com/noetherlabs/.github/blob/main/SECURITY.md).
