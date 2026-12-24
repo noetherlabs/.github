@@ -4,48 +4,41 @@
   </a>
 </p>
 
-<h3 align="center">Keeping satellite laser links in focus.</h3>
+<p align="center"><strong>Adaptive control and calibration for satellite laser links.</strong></p>
 
 <p align="center">
-  <a href="https://www.noether.one/research">Research</a> ·
-  <a href="https://www.noether.one/docs">Documentation</a> ·
-  <a href="https://huggingface.co/n01labs">Datasets</a> ·
-  <a href="https://github.com/noetherlabs/.github/blob/main/CONTRIBUTING.md">Contribute</a>
-</p>
-
-How much more data could a telescope receive from orbit if we changed only its software?
-
-At a ground station, turbulence bends the incoming wavefront. Some of the laser light misses the receiving fiber. We build adaptive control and calibration software that estimates how to move a mirror to get more of that light into the fiber.
-
-Two questions guide our open work. You can check either result with Python and the files in the repository.
-
-<p align="center">
-  <a href="https://github.com/noetherlabs/probebench/blob/main/results/development-20261014/report.md"><img src="https://raw.githubusercontent.com/noetherlabs/probebench/3be18c5fcb6289a69364418dfc7c23aa84b806fe/results/development-20261014/ambiguity.png" width="48%" alt="Two signs of defocus before and after probing"></a>
-  <a href="https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md"><img src="https://raw.githubusercontent.com/noetherlabs/noether-twin/b1a357dfd83ce94668a4b0e34d4d415e67868624/results/registration_development_v1/predictive-loss.png" width="48%" alt="Paired predictive loss at three mirror offsets"></a>
-</p>
-
-### [ProbeBench](https://github.com/noetherlabs/probebench) &nbsp;·&nbsp; Which image should we take next?
-
-Two equally blurred stars can need opposite corrections. A small, deliberate change to the mirror reveals which way to move it. The cost is another exposure, and sometimes a much worse image while the mirror moves.
-
-[Compare four ways to spend the same photons](https://github.com/noetherlabs/probebench#start-with-the-data) · [See the optical images](https://github.com/noetherlabs/probebench/blob/main/results/development-20261014/report.md) · [Contribute](https://github.com/noetherlabs/probebench#contribute)
-
-### [Noether Twin](https://github.com/noetherlabs/noether-twin) &nbsp;·&nbsp; When does a finer model beat calibration?
-
-We used eight images to estimate how far a mirror had shifted. Fitting that shift improved the coarse model in both shifted cases. A finer model with no adjustment still predicted the next images better on average in all three cases.
-
-[Recompute the comparison](https://github.com/noetherlabs/noether-twin#check-the-result) · [Read the study](https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md) · [Contribute](https://github.com/noetherlabs/noether-twin#contribute)
-
-Both studies use simulations. The field test we care about is how much useful data reaches the modem during a clear satellite pass.
-
----
-
-<p align="center">
-  <a href="https://www.noether.one">Website</a> ·
-  <a href="https://github.com/noetherlabs">GitHub</a> ·
-  <a href="https://huggingface.co/n01labs">Hugging Face</a> ·
-  <a href="https://x.com/n01labs">X</a> ·
+  <a href="https://www.noether.one">Website</a> &nbsp;·&nbsp;
+  <a href="https://www.noether.one/docs">Docs</a> &nbsp;·&nbsp;
+  <a href="https://www.noether.one/research">Research</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/n01labs">Datasets</a> &nbsp;·&nbsp;
   <a href="mailto:founders@noether.one">Contact</a>
 </p>
 
-<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Designed in Bengaluru, India.</sub></p>
+<p align="center">
+  <a href="https://github.com/noetherlabs/probebench/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/noetherlabs/probebench/validate.yml?branch=main&amp;label=ProbeBench" alt="ProbeBench checks"></a>
+  <a href="https://github.com/noetherlabs/noether-twin/actions/workflows/registration.yml"><img src="https://img.shields.io/github/actions/workflow/status/noetherlabs/noether-twin/registration.yml?branch=main&amp;label=Noether%20Twin" alt="Noether Twin checks"></a>
+</p>
+
+**How much more data could a telescope receive from orbit if we changed only its software?**
+
+Turbulence distorts a satellite’s laser beam as it passes through the atmosphere. At the ground station, some of that light misses the receiving fiber. Noether Labs builds software to estimate the distortion and adjust a mirror to bring more light into the fiber.
+
+## Research Index
+
+### [ProbeBench](https://github.com/noetherlabs/probebench)
+
+**Which measurement should a controller take next?** Two wavefronts can produce the same image and need opposite corrections. ProbeBench lets you apply a known change to the optics, take another exposure and see what the new image reveals.
+
+In a [288-episode simulation](https://github.com/noetherlabs/probebench/blob/main/docs/scalar-command-response-results.md), a fixed sequence gave the lowest average residual error when the mirror responded as expected. When the response was 10% weaker or stronger, an adaptive sequence did better on average. The fixed sequence still gave lower mean error for small initial aberrations.
+
+[See the images](https://github.com/noetherlabs/probebench/blob/main/results/development-20261014/report.md) · [Run the experiment](https://github.com/noetherlabs/probebench#run) · [Get the data](https://huggingface.co/datasets/n01labs/probebench)
+
+### [Noether Twin](https://github.com/noetherlabs/noether-twin)
+
+**Can eight images make a coarser optical model as accurate as a finer one?** We simulated a shift between the mirror and the telescope pupil. Fitting that shift improved predictions on the 128-sample grid in both shifted cases. The uncalibrated 256-sample model still had lower mean loss in all three cases.
+
+[Read the study](https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md) · [Reproduce the figures](https://github.com/noetherlabs/noether-twin#install-and-check) · [Get the data](https://huggingface.co/datasets/n01labs/twin-registration-development-v1)
+
+Both studies use simulations. The open question for a ground station is how much additional data reaches the modem during a pass with the same telescope.
+
+<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Built in Bengaluru, India.</sub></p>
