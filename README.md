@@ -24,7 +24,7 @@ File scientific issues in the project that produced the result. Use [this tracke
 <p align="center">
   <a href="https://www.noether.one">Website</a> ·
   <a href="https://github.com/noetherlabs">GitHub</a> ·
-  <a href="https://huggingface.co/n01labs">Hugging Face</a> ·
+  <a href="https://huggingface.co/noetherlabs">Hugging Face</a> ·
   <a href="https://x.com/n01labs">X</a> ·
   <a href="mailto:founders@noether.one">Contact</a>
 </p>
