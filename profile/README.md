@@ -10,7 +10,7 @@
   <a href="https://www.noether.one">Website</a> &nbsp;·&nbsp;
   <a href="https://www.noether.one/docs">Docs</a> &nbsp;·&nbsp;
   <a href="https://www.noether.one/research">Research</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/n01labs">Datasets</a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/noetherlabs">Datasets</a> &nbsp;·&nbsp;
   <a href="mailto:founders@noether.one">Contact</a>
 </p>
 
@@ -31,13 +31,13 @@ Turbulence distorts a satellite’s laser beam as it passes through the atmosphe
 
 In a [288-episode simulation](https://github.com/noetherlabs/probebench/blob/main/docs/scalar-command-response-results.md), a fixed sequence gave the lowest average residual error when the mirror responded as expected. When the response was 10% weaker or stronger, an adaptive sequence did better on average. The fixed sequence still gave lower mean error for small initial aberrations.
 
-[See the images](https://github.com/noetherlabs/probebench/blob/main/results/development-20261014/report.md) · [Run the experiment](https://github.com/noetherlabs/probebench#run) · [Get the data](https://huggingface.co/datasets/n01labs/probebench)
+[See the images](https://github.com/noetherlabs/probebench/blob/main/results/development-20261014/report.md) · [Run the experiment](https://github.com/noetherlabs/probebench#run) · [Get the data](https://huggingface.co/datasets/noetherlabs/probebench)
 
 ### [Noether Twin](https://github.com/noetherlabs/noether-twin)
 
 **Can eight images make a coarser optical model as accurate as a finer one?** We simulated a shift between the mirror and the telescope pupil. Fitting that shift improved predictions on the 128-sample grid in both shifted cases. The uncalibrated 256-sample model still had lower mean loss in all three cases.
 
-[Read the study](https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md) · [Reproduce the figures](https://github.com/noetherlabs/noether-twin#install-and-check) · [Get the data](https://huggingface.co/datasets/n01labs/twin-registration-development-v1)
+[Read the study](https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md) · [Reproduce the figures](https://github.com/noetherlabs/noether-twin#install-and-check) · [Get the data](https://huggingface.co/datasets/noetherlabs/twin-registration-development-v1)
 
 Both studies use simulations. The open question for a ground station is how much additional data reaches the modem during a pass with the same telescope.
 
