@@ -69,6 +69,19 @@ Try changing the key to `estimated128_minus_nominal256` to compare against a fin
 
 For a separate example of contributing upstream, see the [merged fix for phase and polarization in fiber coupling](https://github.com/ehpor/hcipy/pull/405). It postdates the HCIPy release used here.
 
+## Optical software
+
+The examples below use synthetic inputs. Each link opens a short experiment with its own setup instructions and expected output.
+
+| Library | How we use it | Try the example |
+| --- | --- | --- |
+| [dLux](https://github.com/LouisDesdoigts/dLux) | Model how a mirror changes the image in Noether Twin. | [Compare the predicted response of each pixel with two simulated exposures.](https://github.com/noetherlabs/dLux/tree/noether/example/examples/noether) |
+| [abcdLux](https://github.com/LouisDesdoigts/abcdLux) | Reuse diffraction kernels when benchmarking propagation. | [Tilt a wavefront and predict the displacement of the focal spot.](https://github.com/noetherlabs/abcdLux/tree/noether/example/examples/noether) |
+| [Optax](https://github.com/google-deepmind/optax) | Apply gradient updates during controller training. | [Use the same optimizer to fit the centre of a synthetic spot.](https://github.com/noetherlabs/optax/tree/noether/example/examples/noether) |
+| [SPECULA](https://github.com/ArcetriAdaptiveOptics/SPECULA) | Check wavefront sensor calibration against an independent simulation. | [Compare the detector signals for opposite tilts.](https://github.com/noetherlabs/SPECULA/tree/noether/example/examples/noether) |
+
+Use the linked upstream projects for library releases and updates. Our forks preserve the versions used by the examples. To report a concern about an example, follow our [security policy](SECURITY.md).
+
 ## First contribution
 
 Add a count of lower, equal and higher losses beside each mean in [compare_grids.py](https://github.com/noetherlabs/noether-twin/blob/main/scripts/compare_grids.py). Test that each group includes all 16 noisy cases and excludes the noiseless diagnostic. Follow the [Noether Twin contribution guide](https://github.com/noetherlabs/noether-twin/blob/main/CONTRIBUTING.md) for tests and source tracking.
