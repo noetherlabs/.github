@@ -25,7 +25,7 @@ Turbulence distorts a satellite’s laser beam as it passes through the atmosphe
 
 We use station telemetry to trace interruptions in satellite laser downlinks and model how mirror alignment and control affect the light coupled into the receiving fiber.
 
-Follow our [developer guide](https://www.noether.one/docs/developer-guide) to compare calibration methods and run a simulated mirror probe.
+Follow our [developer guide](https://www.noether.one/docs/developer-guide) to compare calibration methods and run a simulated mirror probe. The [optical software examples](https://github.com/noetherlabs/.github/blob/main/DEVELOPER_GUIDE.md#optical-software) cover dLux, abcdLux, Optax and SPECULA.
 
 ## Research Index
 
