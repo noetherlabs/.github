@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<p align="center"><strong>Adaptive control and calibration for satellite laser links.</strong></p>
+<p align="center"><strong>Noether Labs develops adaptive optics and calibration software for optical ground stations.</strong></p>
 
 <p align="center">
   <a href="https://www.noether.one">Website</a> &nbsp;·&nbsp;
@@ -21,7 +21,11 @@
 
 **How much more data could a telescope receive from orbit if we changed only its software?**
 
-Turbulence distorts a satellite’s laser beam as it passes through the atmosphere. At the ground station, some of that light misses the receiving fiber. Noether Labs builds software to estimate the distortion and adjust a mirror to bring more light into the fiber.
+Turbulence distorts a satellite’s laser beam as it passes through the atmosphere. At the ground station, some of that light misses the receiving fiber. We build software to estimate that distortion and adjust a mirror to bring more light into the fiber.
+
+We use station telemetry to trace interruptions in satellite laser downlinks and model how mirror alignment and control affect the light coupled into the receiving fiber.
+
+Follow our [developer guide](https://www.noether.one/docs/developer-guide) to compare calibration methods and run a simulated mirror probe. The [optical software examples](https://github.com/noetherlabs/.github/blob/main/DEVELOPER_GUIDE.md#optical-software) cover dLux, abcdLux, Optax and SPECULA.
 
 ## Research Index
 
@@ -39,6 +43,12 @@ In a [288-episode simulation](https://github.com/noetherlabs/probebench/blob/mai
 
 [Read the study](https://github.com/noetherlabs/noether-twin/blob/main/results/registration_development_v1/README.md) · [Reproduce the figures](https://github.com/noetherlabs/noether-twin#install-and-check) · [Get the data](https://huggingface.co/datasets/noetherlabs/twin-registration-development-v1)
 
-Both studies use simulations. The open question for a ground station is how much additional data reaches the modem during a pass with the same telescope.
+### [HCIPy](https://github.com/noetherlabs/hcipy)
 
-<p align="center"><sub><a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a>. Built in Bengaluru, India.</sub></p>
+**How can you tell whether a mirror has shifted?** In our simulation, two alignments produce the same image when the mirror is flat. Move one actuator by 30 nm and the images differ. This example uses HCIPy as the optical reference for Noether Twin.
+
+[Run the mirror probe](https://github.com/noetherlabs/hcipy/tree/noether/registration-example/examples/noether) · [Explore the reference model](https://github.com/noetherlabs/noether-twin/blob/9cc854ea2b48e815badf72f7099deff851e6f512/src/noether_optics/bench/twin_intervention.py#L791-L867) · [Contribute](https://github.com/noetherlabs/.github/blob/main/CONTRIBUTING.md)
+
+These experiments use simulations. The open question for a ground station is how much additional data reaches the modem during a pass with the same telescope.
+
+<p align="center"><sub>ProbeBench and Noether Twin · <a href="https://github.com/noetherlabs/probebench/blob/main/LICENSE">Apache 2.0</a> &nbsp;·&nbsp; HCIPy · <a href="https://github.com/noetherlabs/hcipy/blob/noether/registration-example/LICENSE">MIT</a><br>Built in Bengaluru, India.</sub></p>
