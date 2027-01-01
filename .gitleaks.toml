@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Name of a result field in a documentation example"
+condition = "AND"
+paths = ['''^DEVELOPER_GUIDE\.md$''']
+regexTarget = "line"
+regexes = ['''estimated128_minus_nominal128''']
